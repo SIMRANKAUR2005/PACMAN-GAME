@@ -102,7 +102,7 @@ Additional behaviors:
 
 ```
 📁 random-pacman
- ├── main.py        # Complete game logic
+ ├── ai_pacman_project.py        # Complete game logic
  ├── README.md      # Project documentation
 ```
 
@@ -119,7 +119,7 @@ pip install pygame
 ### 2️⃣ Run the Game
 
 ```bash
-python main.py
+python ai_pacman_project.py
 ```
 
 ---
